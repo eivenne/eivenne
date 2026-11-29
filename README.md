@@ -1,9 +1,17 @@
-## Hey! 👋
-I'm @**eautopian**, you can find me on most platforms with the same handle.<br/>
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=eautopian&label=Profile%20views&color=0e75b6&style=flat" alt="eautopian" />
-</p>
-<code><img height="28" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="28" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png"></code>
-<code><img height="28" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="28" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/lua/lua.png"></code>
+<img align="right" src="https://lanyard.cnrad.dev/api/1536229453649285140?bg=220e1b&hideActivity=true" />
+
+hi! 👋
+
+i'm @**siywen**, i code as a hobby alongside my current education learning programming! :)
+
+i'm currently working on a few closed source projects in **typescript, python, and luau**. a few of my projects:
+
+- **bliss**: an upcoming discord bot built with [seyfert](https://www.seyfert.dev/) and [elysia](https://elysiajs.com/) via [bun runtime](https://bun.com/)
+- **destinies:** an upcoming roblox game based on _the vampire diaries_ using [jecs](https://github.com/Ukendio/jecs) & [rojo](https://rojo.space/)
+
+---
+
+contact me:
+
+- discord: `@siywen`
+- website: [siywen.fyi](https://siywen.fyi)
