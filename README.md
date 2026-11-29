@@ -1,8 +1,12 @@
-<img align="right" src="https://lanyard.cnrad.dev/api/1536229453649285140?bg=220e1b&hideActivity=true" />
-
+<a href="https://discord.com/users/1536229453649285140">
+  <img
+    align="right"
+    src="https://lanyard.cnrad.dev/api/1536229453649285140?bg=220e1b&hideActivity=true"
+  />
+</a>
 hi! 👋
 
-i'm @**siywen**, i code as a hobby alongside my current education learning programming! :)
+i'm @**siywen**, i'm uk-based and i code as a hobby alongside my current education learning programming! :)
 
 i'm currently working on a few closed source projects in **typescript, python, and luau**. a few of my projects:
 
