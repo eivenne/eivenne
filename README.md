@@ -1,7 +1,7 @@
 <a href="https://discord.com/users/1536229453649285140">
   <img
     align="right"
-    src="https://lanyard.cnrad.dev/api/1536229453649285140?bg=220e1b&hideActivity=true"
+    src="https://lanyard.cnrad.dev/api/1536229453649285140?bg=000000&hideActivity=true"
   />
 </a>
 hi! 👋
