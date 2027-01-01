@@ -6,7 +6,7 @@
 </a>
 hi! 👋
 
-i'm @**siywen**, i'm uk-based and i code as a hobby alongside my current education learning programming! :)
+i'm @**eivenne**, i'm uk-based and i code as a hobby alongside my current education learning programming! :)
 
 i'm currently working on a few closed source projects in **typescript, python, and luau**. a few of my projects:
 
@@ -17,5 +17,5 @@ i'm currently working on a few closed source projects in **typescript, python, a
 
 contact me:
 
-- discord: `@siywen`
+- discord: `@eivenne`
 - website: [siywen.fyi](https://siywen.fyi)
